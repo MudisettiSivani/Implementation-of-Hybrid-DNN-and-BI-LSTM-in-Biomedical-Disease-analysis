@@ -1,1 +1,16 @@
-This project implements a Hybrid Deep Neural Network (DNN) and Bi-Directional Long Short-Term Memory (Bi-LSTM) model to analyze biomedical datasets and predict disease outcomes with improved accuracy. The combination of DNN for feature extraction and Bi-LSTM for sequential data learning enables robust handling of complex biomedical patterns. The project includes data preprocessing, model training, evaluation using performance metrics, and visualization of results.
+# Major Project: Hybrid DNN-BiLSTM Model for Biomedical Disease Analysis
+
+## 📌 Overview
+This project implements a deep learning model using **Hybrid DNN-BiLSTM architecture** for biomedical disease analysis.  
+The model combines Dense Neural Networks (DNN) for feature extraction with Bi-directional LSTMs for sequence learning, improving accuracy and robustness.
+
+## 🛠️ Tech Stack
+- Python  
+- NumPy, Pandas  
+- Scikit-learn  
+- TensorFlow / Keras  
+- Matplotlib  
+- Graphviz, Pydot (for model visualization)
+
+## 📂 Project Structure
+
